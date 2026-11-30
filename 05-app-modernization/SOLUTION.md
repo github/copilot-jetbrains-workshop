@@ -24,9 +24,9 @@ Check, upgrade, then check again. First, IntelliJ's Vulnerable Dependencies chec
 
 Before you start, open `05-app-modernization` in its own window, and install the **GitHub Copilot modernization** plugin, as in the README. If you turned on the sandbox in lesson 3, turn it off: in Settings → GitHub Copilot → Sandbox, untick **Enable Sandbox by default for new Copilot sessions**. In the sandbox, Copilot can't run Maven.
 
-1. **See what's vulnerable.** Choose Code → Analyze Code → **Vulnerable Dependencies**. The Problems tool window opens on its **Security** tab: in this run, the old app had 25 issues. Click a library to see its CVEs. That's your starting point, to compare with after the upgrade.
+1. **See what's vulnerable.** Choose Code → Analyze Code → **Vulnerable Dependencies**. The Problems tool window opens on its **Security** tab: in this run, the old app had 26 issues. Click a library to see its CVEs. That's your starting point, to compare with after the upgrade.
 
-   ![Vulnerable Dependencies finds 25 issues, and shows the CVEs of Guava 28.1-jre](../screenshots/05-app-modernization/vulnerable-before.png)
+   ![Vulnerable Dependencies finds 26 issues, and shows the CVEs of Guava 28.1-jre](../screenshots/05-app-modernization/vulnerable-before.png)
 
 2. **Turn on the plugin's tools.** In the chat box, click **Configure tools** (the sliders icon), and search for `appmod`. If **appmod-mcp-server** says **Stopped**, click **Start**: you can't tick it while it's stopped. Make sure it's ticked, then click **Apply**. With these tools, Copilot plans the upgrade, builds the app, runs the tests and checks for CVEs.
 

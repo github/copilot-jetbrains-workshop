@@ -51,7 +51,7 @@ You check, upgrade, then check again. First, see which libraries are vulnerable 
 
 1. **See what's vulnerable.** Choose Code → Analyze Code → **Vulnerable Dependencies**. Its **Security** tab lists the old libraries with known CVEs. That's your starting point, to compare with after the upgrade.
 
-   ![Vulnerable Dependencies finds 25 issues, and shows the CVEs of Guava 28.1-jre](../screenshots/05-app-modernization/vulnerable-before.png)
+   ![Vulnerable Dependencies finds 26 issues, and shows the CVEs of Guava 28.1-jre](../screenshots/05-app-modernization/vulnerable-before.png)
 
 2. **Turn on the plugin's tools.** In the chat box, click **Configure tools** (the sliders icon), and search for `appmod`. If **appmod-mcp-server** says **Stopped**, click **Start**: you can't tick it while it's stopped. Make sure it's ticked, then click **Apply**.
 
