@@ -59,11 +59,11 @@ You check, upgrade, then check again. First, see which libraries are vulnerable 
 
 3. **Ask for the upgrade.** Start a new chat, and choose the **modernize-java-upgrade** agent. Under the chat box, make sure it says **Copilot**, not **Local**. Then send:
 
-   > Upgrade this app to Java 25 and the latest Spring Boot 4. Use the JDK 25 that's installed, move the tests to JUnit Jupiter without changing what they check, and upgrade any library with known CVEs.
+   > Upgrade this app to Java 25 and the latest Spring Boot 4. Use the JDK 25 that's installed, move the tests to JUnit Jupiter without changing what they check, and upgrade any library with known CVEs. Don't read SOLUTION.md.
 
       ![The modernize-java-upgrade agent with the prompt, running on this computer with Copilot](../screenshots/05-app-modernization/prompt.png)
 
-      If a **Question** card asks how to handle version control, choose **Skip branching/commits**. A branch and commits would also take in the changes you made in the other lessons.
+      If a **Question** card asks how to handle version control, choose **Skip branching/commits**. A branch and commits would also take in the changes you made in the other lessons. The card may not appear, and the agent may create a branch and commits on its own.
 
       Copilot writes a plan, `plan.md`, in a new folder under `.github/modernize/java-upgrade/`, then upgrades in steps. It can take 8 to 15 minutes. At the end, it writes `summary.md` next to the plan.
 

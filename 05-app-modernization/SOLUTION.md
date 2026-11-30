@@ -34,13 +34,13 @@ Before you start, open `05-app-modernization` in its own window, and install the
 
 3. **Ask the upgrade agent.** Start a new chat, and choose the **modernize-java-upgrade** agent. If it isn't in the list, check in Settings → Plugins that **GitHub Copilot modernization** is turned on, and restart IntelliJ. Under the chat box, make sure it says **Copilot**, not **Local**. Then send:
 
-   > Upgrade this app to Java 25 and the latest Spring Boot 4. Use the JDK 25 that's installed, move the tests to JUnit Jupiter without changing what they check, and upgrade any library with known CVEs.
+   > Upgrade this app to Java 25 and the latest Spring Boot 4. Use the JDK 25 that's installed, move the tests to JUnit Jupiter without changing what they check, and upgrade any library with known CVEs. Don't read SOLUTION.md.
 
    The prompt sets the targets, and the limits: use the JDK you already have, keep what the tests check, and fix known CVEs.
 
    ![The modernize-java-upgrade agent with the prompt, running on this computer with Copilot](../screenshots/05-app-modernization/prompt.png)
 
-   A **Question** card may ask how to handle version control. The agent normally makes a branch, `appmod/java-upgrade-<id>`, and commits each step, but those commits would take in every uncommitted change in the repo, including your work in the other lessons. Choose **Skip branching/commits**: the changes stay uncommitted, for you to check.
+   A **Question** card may ask how to handle version control. If it does, choose **Skip branching/commits**: the agent would otherwise make a branch, `appmod/java-upgrade-<id>`, and commit each step, which would also take in every uncommitted change in the repo, including your work in the other lessons. The card may not appear, and the agent may create a branch and commits on its own.
 
    The **Upgrade Runtime & Frameworks** button in the tool window starts an upgrade too, but in a **Local** chat, which runs its commands in IntelliJ's terminal. Version 1.14.0 of the plugin stops that terminal from starting, so the chat stops at its first command ([known issue](https://github.com/microsoft/github-copilot-appmod/issues/213)). Version 1.14.1 fixes the terminal.
 

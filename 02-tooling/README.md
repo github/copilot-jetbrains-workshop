@@ -68,7 +68,7 @@ Write your own prompts: steps 3 and 4 say what to ask for. Name the lesson's fol
 
 1. **Turn on IntelliJ's MCP server.** In Settings → AI → MCP Server, select **Enable MCP Server**, click **Enable** to confirm, and click **OK**. If Settings has no **AI** page, search Settings for MCP Server.
 
-   ![Settings, MCP Server, with Enable MCP Server selected](../screenshots/02-tooling/mcp-server-setting.png)
+   ![Settings, AI, MCP Server, with the Enable MCP Server? confirmation](../screenshots/02-tooling/mcp-server-setting.png)
 
    Copilot can now use IntelliJ's tools. In **Customizations**, at the top of Chat, **MCP Servers** lists **IntelliJ IDEA MCP Server** as **Running**. It can show **Error** until you restart it: click **⋯** next to it, and choose **Restart Server**. If it still shows **Error**, restart IntelliJ.
 
