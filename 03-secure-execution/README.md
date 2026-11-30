@@ -89,7 +89,7 @@ You run the same tool twice, with the same prompt. The first run, without the sa
 
 5. **Open Policy Diagnostics**, in a **This computer** session: from the **Diagnostics** icon at the top of Chat, or, if there's no such icon, from the Options menu (**⋮**). The report opens in an editor tab. It shows what your organization manages. Settings with no managed value show `null`.
 
-6. **Clean up.** Delete the `.trail-store` folder: `rm -r ~/.trail-store` (in Windows PowerShell, `Remove-Item -Recurse "$HOME\.trail-store"`). If you copied `managed-settings.json`, delete it, and restart IntelliJ. Then, in Settings → GitHub Copilot → Sandbox, turn off **Enable Sandbox by default for new Copilot sessions**: in the sandbox, Copilot can't run the Maven builds of the other lessons.
+6. **Clean up.** Delete the `.trail-store` folder: `rm -r ~/.trail-store` (in Windows PowerShell, `Remove-Item -Recurse "$HOME\.trail-store"`). If you copied `managed-settings.json`, delete it, and restart IntelliJ. Then, in Settings → GitHub Copilot → Sandbox, turn off **Enable Sandbox by default for new Copilot sessions**: in the sandbox, Copilot can't run the Maven builds of the other lessons. If you changed **Allow developer tool access** or **Filesystem permissions** there, change them back.
 
 <details>
 <summary>Hints</summary>
@@ -98,7 +98,7 @@ The tool reads `supplier/prices-2027-02.csv`, so it must run from the `03-secure
 
 If a step says **Invoked**, IntelliJ's MCP server ran the tool, outside the sandbox. Turn the server off, and try again in a new session.
 
-If the sandbox fails to start because it can't read a tool folder, such as `/usr/local/share/corepack`, try this in Settings → GitHub Copilot → Sandbox: untick **Allow developer tool access**, add your JDK folder to the sandbox's read paths, and in the prompt give the full path to `java`. Then try again in a new session.
+If the sandbox fails to start because it can't read a tool folder, such as `/usr/local/share/corepack`, try this in Settings → GitHub Copilot → Sandbox: untick **Allow developer tool access**, and under **Filesystem permissions**, click **+** and add your JDK folder as **Read-only**. Then, in a new session, send the prompt again, with the full path to `java`. Change these settings back when you clean up.
 
 If the sandboxed run fails with no `OK` line, the local sandbox may not work on your computer: check the requirements in [Get started](#get-started). Use the cloud sandbox instead, which is billed by usage: in the environment picker under the chat box, change **This computer** to **Cloud sandbox**, and send the same prompt. Your files aren't on that computer at all, so the tool can't read `canary.txt` there either. If the picker doesn't list **Cloud sandbox**, read the sandboxed run in the [solution](SOLUTION.md#2-run-it-in-the-sandbox).
 
