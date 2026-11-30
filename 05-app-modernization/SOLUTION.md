@@ -40,9 +40,11 @@ Before you start, open `05-app-modernization` in its own window, and install the
 
    ![The modernize-java-upgrade agent with the prompt, running on this computer with Copilot](../screenshots/05-app-modernization/prompt.png)
 
+   A **Question** card may ask how to handle version control. The agent normally makes a branch, `appmod/java-upgrade-<id>`, and commits each step, but those commits would take in every uncommitted change in the repo, including your work in the other lessons. Choose **Skip branching/commits**: the changes stay uncommitted, for you to check.
+
    The **Upgrade Runtime & Frameworks** button in the tool window starts an upgrade too, but in a **Local** chat, which runs its commands in IntelliJ's terminal. Version 1.14.0 of the plugin stops that terminal from starting, so the chat stops at its first command ([known issue](https://github.com/microsoft/github-copilot-appmod/issues/213)). Version 1.14.1 fixes the terminal.
 
-4. **Check the plan.** Before it changes any code, Copilot writes an upgrade plan, `plan.md`, in a new folder under `.github/modernize/java-upgrade/`: your guidelines, the goals, and each library's current and new version. Check that the goals match your prompt. Then it upgrades in steps, sometimes through Spring Boot 3.5 on the way, and builds the app after each step. It may also make a branch, `appmod/java-upgrade-<id>`, and commit each step, so you can review or undo each one.
+4. **Check the plan.** Before it changes any code, Copilot writes an upgrade plan, `plan.md`, in a new folder under `.github/modernize/java-upgrade/`: your guidelines, the goals, and each library's current and new version. Check that the goals match your prompt. Then it upgrades in steps, sometimes through Spring Boot 3.5 on the way, and builds the app after each step.
 
    ![plan.md: the guidelines from the prompt, and the goals: Java 25, Spring Boot 4.1.2, JUnit Jupiter, and no libraries with known CVEs](../screenshots/05-app-modernization/plan.png)
 

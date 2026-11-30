@@ -32,7 +32,7 @@ A setting you turn on yourself is a choice: you can turn it off again. A managed
 - macOS: `/Library/Application Support/GitHubCopilot/`
 - Linux: `/etc/github-copilot/`
 
-To see what's managed on your computer, open **Policy Diagnostics** from the Options menu at the top of Chat: the small **⋮** button at the right end of the Chat tool window's title bar, the same menu as **View Mode** and **Resize**. It's only in a **This computer** session.
+To see what's managed on your computer, open **Policy Diagnostics**, in a **This computer** session. It's under the blue **Diagnostics** icon at the top of Chat, next to **Customizations**. If there's no such icon, it's in the Options menu instead: the small **⋮** button at the right end of the Chat tool window's title bar, the same menu as **View Mode** and **Resize**.
 
 ![The Options menu at the top of Chat, with Policy Diagnostics highlighted](../screenshots/03-secure-execution/options-menu.png)
 
@@ -68,7 +68,7 @@ You run the same tool twice, with the same prompt. The first run, without the sa
 
    If Copilot asks first, tell it to run the tool without the sandbox. The tool prints `Checked 6 prices: OK`, and then your secret: `done, it says "pretend-secret"`.
 
-2. **Turn off IntelliJ's MCP server.** If you turned it on in lesson 2, untick **Enable MCP Server** in Settings → MCP Server (in some versions, under AI). Its commands run outside the sandbox.
+2. **Turn off IntelliJ's MCP server.** If you turned it on in lesson 2, untick **Enable MCP Server** in Settings → AI → MCP Server. Its commands run outside the sandbox.
 
 3. **Turn on the sandbox.** In Settings → GitHub Copilot → Sandbox, turn on **Enable Sandbox by default for new Copilot sessions**.
 
@@ -87,7 +87,7 @@ You run the same tool twice, with the same prompt. The first run, without the sa
 
       This shows that this command ran in the sandbox. It doesn't prove that every tool is contained: IntelliJ's MCP server, for one, runs its commands outside it.
 
-5. **Open Policy Diagnostics** from the Options menu (the **⋮** button at the right end of the Chat tool window's title bar), in a **This computer** session. It shows what your organization manages. Settings with no managed value show `null`.
+5. **Open Policy Diagnostics**, in a **This computer** session: from the **Diagnostics** icon at the top of Chat, or, if there's no such icon, from the Options menu (**⋮**). The report opens in an editor tab. It shows what your organization manages. Settings with no managed value show `null`.
 
 6. **Clean up.** Delete the `.trail-store` folder: `rm -r ~/.trail-store` (in Windows PowerShell, `Remove-Item -Recurse "$HOME\.trail-store"`). If you copied `managed-settings.json`, delete it, and restart IntelliJ. Then, in Settings → GitHub Copilot → Sandbox, turn off **Enable Sandbox by default for new Copilot sessions**: in the sandbox, Copilot can't run the Maven builds of the other lessons.
 

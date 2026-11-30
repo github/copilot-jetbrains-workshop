@@ -63,6 +63,8 @@ You check, upgrade, then check again. First, see which libraries are vulnerable 
 
       ![The modernize-java-upgrade agent with the prompt, running on this computer with Copilot](../screenshots/05-app-modernization/prompt.png)
 
+      If a **Question** card asks how to handle version control, choose **Skip branching/commits**. A branch and commits would also take in the changes you made in the other lessons.
+
       Copilot writes a plan, `plan.md`, in a new folder under `.github/modernize/java-upgrade/`, then upgrades in steps. It can take 8 to 15 minutes. At the end, it writes `summary.md` next to the plan.
 
 4. **Check the libraries yourself.** Click **Keep All**, press **Ctrl+Shift+O** to load the Maven changes, and run **Vulnerable Dependencies** again. Copilot's CVE check only looks at the libraries in `pom.xml`, so it can miss the ones that Spring Boot brings in, and its data can differ from IntelliJ's. If any are left, send this prompt, but change the number and the names to the libraries that your check finds:

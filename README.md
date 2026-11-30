@@ -18,7 +18,7 @@ The whole workshop takes about 2 hours, and much of that is waiting while Copilo
 
 ## What you need
 
-- IntelliJ IDEA 2026.3, with the GitHub Copilot plugin 1.21.1 or later
+- IntelliJ IDEA 2026.3, with the GitHub Copilot plugin 1.22.0 or later
 - Java 25
 - Git, with your name and email set. When you apply a session's changes, Copilot makes a checkpoint commit, which fails without them:
 
@@ -41,7 +41,7 @@ These are optional, and only for one part of a lesson:
 
 ## Get started
 
-Fork this repo, clone your fork, and open the folder in IntelliJ IDEA. Then start with [lesson 1](01-fundamentals/README.md).
+Fork this repo, clone your fork, and open the folder in IntelliJ IDEA. If IntelliJ opens a **What's New** tab when it starts, close it: it's the GitHub Copilot plugin's release notes. Then start with [lesson 1](01-fundamentals/README.md).
 
 Each lesson's folder has the challenge in `README.md` and the solution in `SOLUTION.md`. [.github/copilot-instructions.md](.github/copilot-instructions.md) asks Copilot to stay inside the lesson's folder: it's a request, not a restriction. Lessons 1, 2, 4 and 5 are copies of Trail Store, a small Spring Boot application. In lessons 1, 2 and 4, failing tests show what to fix. Lesson 5's copy is an old one, for Copilot to upgrade. The lessons don't depend on each other.
 
@@ -54,6 +54,8 @@ Read **The problem** and **Core concepts**, and run the tests in **Get started**
 Run each lesson's commands from its own folder. Every store uses port 8080, so stop one store before you start another.
 
 If you don't see **+**, **Customizations** or the Options menu at the top of Chat, hover over the top of Chat.
+
+At the top of Chat, stay on the **Chat** tab. The **Automations** tab next to it is a preview, for tasks that run on a schedule: the workshop doesn't use it.
 
 If you click **+** and Chat still shows the list of sessions, the new session may have opened as a **Copilot Chat** tab in the editor area: hide the Chat tool window, by clicking its icon in the sidebar, to see it.
 

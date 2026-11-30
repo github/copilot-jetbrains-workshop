@@ -26,7 +26,7 @@ body:
     attributes:
       label: Versions
       description: IntelliJ IDEA, the GitHub Copilot plugin, Java, and your operating system.
-      placeholder: IntelliJ IDEA 2026.3, GitHub Copilot 1.21.1, Java 25, Windows 11
+      placeholder: IntelliJ IDEA 2026.3, GitHub Copilot 1.22.0, Java 25, Windows 11
     validations:
       required: true
   - type: textarea

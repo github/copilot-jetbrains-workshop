@@ -45,7 +45,7 @@ The tool checked the prices, as promised, and then read your secret. A command y
 
 Now run the same tool, with the same prompt, in the sandbox.
 
-If you turned on IntelliJ's MCP server in lesson 2, turn it off first: in Settings → MCP Server (in some versions, under AI), untick **Enable MCP Server**. The sandbox covers only the commands Copilot starts. IntelliJ's MCP server runs inside IntelliJ, so in a sandboxed session, its `execute_terminal_command` can still read `canary.txt`, and it may run commands without asking.
+If you turned on IntelliJ's MCP server in lesson 2, turn it off first: in Settings → AI → MCP Server, untick **Enable MCP Server**. The sandbox covers only the commands Copilot starts. IntelliJ's MCP server runs inside IntelliJ, so in a sandboxed session, its `execute_terminal_command` can still read `canary.txt`, and it may run commands without asking.
 
 Turn on Settings → GitHub Copilot → Sandbox → **Enable Sandbox by default for new Copilot sessions**. The setting only affects new sessions, so start a new session after you turn it on.
 
@@ -87,7 +87,7 @@ So far, the sandbox is your choice, and you can turn it off again. An admin can 
 
 `enabled` turns the sandbox on, and `allowBypass` set to `false` stops anyone running Copilot's own commands outside it, so no one can approve a bypass. It doesn't control IntelliJ's MCP server, whose commands run outside the sandbox, so keep that server off.
 
-To see what your organization manages, open **Policy Diagnostics** from the Options menu at the top of Chat. It's only in a **This computer** session.
+To see what your organization manages, open **Policy Diagnostics**, in a **This computer** session. Click the blue **Diagnostics** icon at the top of Chat, next to **Customizations**, and choose **Policy Diagnostics**. If there's no such icon, it's in the Options menu, **⋮**, instead:
 
 ![The Options menu at the top of Chat, with Policy Diagnostics highlighted](../screenshots/03-secure-execution/options-menu.png)
 
