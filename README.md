@@ -41,7 +41,7 @@ These are optional, and only for one part of a lesson:
 
 ## Get started
 
-Fork this repo, clone your fork, and open the folder in IntelliJ IDEA. If IntelliJ opens a **What's New** tab when it starts, close it: it's the GitHub Copilot plugin's release notes. Then start with [lesson 1](01-fundamentals/README.md).
+Fork [github/copilot-jetbrains-workshop](https://github.com/github/copilot-jetbrains-workshop), clone your fork, and open the folder in IntelliJ IDEA. If IntelliJ opens a **What's New** tab when it starts, close it: it's the GitHub Copilot plugin's release notes. Then start with [lesson 1](01-fundamentals/README.md).
 
 Each lesson's folder has the challenge in `README.md` and the solution in `SOLUTION.md`. [.github/copilot-instructions.md](.github/copilot-instructions.md) asks Copilot to stay inside the lesson's folder: it's a request, not a restriction. Lessons 1, 2, 4 and 5 are copies of Trail Store, a small Spring Boot application. In lessons 1, 2 and 4, failing tests show what to fix. Lesson 5's copy is an old one, for Copilot to upgrade. The lessons don't depend on each other.
 

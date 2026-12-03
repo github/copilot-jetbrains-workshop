@@ -39,7 +39,7 @@ Some changes come in a chain: add a field to a record, and every place that crea
 
 ## Get started
 
-Open this repo in IntelliJ IDEA with the GitHub Copilot plugin, and run the tests:
+Open your clone of [github/copilot-jetbrains-workshop](https://github.com/github/copilot-jetbrains-workshop) in IntelliJ IDEA with the GitHub Copilot plugin, and run the tests:
 
 ```bash
 cd 01-fundamentals
